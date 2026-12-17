@@ -82,6 +82,10 @@
           <label for="message">Project Details <span class="req">*</span></label>
           <textarea id="message" name="message" required placeholder="Tell us about your project, location, and timeline."></textarea>
         </div>
+        <div class="hp" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;">
+          <label for="company">Company</label>
+          <input type="text" id="company" name="company" tabindex="-1" autocomplete="off" />
+        </div>
         <button type="submit" class="btn btn-dark" style="width:100%;">Send Message</button>
         <div class="status" id="form-status" role="status" aria-live="polite"></div>
       </form>
